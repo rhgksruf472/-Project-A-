@@ -1,0 +1,69 @@
+{
+  "brief": {
+    "industry": "성장 협업 플랫폼",
+    "target": "코딩 교육을 희망하는 모든 사람",
+    "keywords": [
+      "AI",
+      "자기주도",
+      "협업"
+    ],
+    "tone": "진취적이고 능동적인",
+    "competitors": [
+      "코디세이",
+      "멋사",
+      "EBS"
+    ],
+    "notes": "협업과 자기주도 학습을 강조. 우주선, 우주 탐험, 빛나는 행성을 탐험하는 이미지"
+  },
+  "names": [
+    {
+      "name_ko": "코스모항해",
+      "name_en": "CosmoVoyage",
+      "meaning": "우주 탐험을 통해 AI 기반 협업 학습을 경험한다는 의미"
+    },
+    {
+      "name_ko": "스타코드",
+      "name_en": "StarCode",
+      "meaning": "별처럼 빛나는 코딩 기술을 자기주도적으로 배우고 협업한다는 의미"
+    },
+    {
+      "name_ko": "은하엑스",
+      "name_en": "GalaxyX",
+      "meaning": "미지의 은하를 탐험하듯 AI와 함께 코딩을 배우고 협업한다는 의미"
+    },
+    {
+      "name_ko": "우주코드",
+      "name_en": "AstroCode",
+      "meaning": "우주를 향해 나아가는 AI 기반 코딩 학습과 협업을 상징"
+    }
+  ],
+  "slogans": [
+    "Explore Beyond: Collaborate and Lead",
+    "Navigate the Stars of Self-Driven Growth",
+    "AI-Powered Journeys to Collaborative Success"
+  ],
+  "story": "광활한 우주를 탐험하는 꿈에서 시작된 우리의 플랫폼은, AI와 함께 새로운 차원의 협업을 실현합니다. 저마다의 빛나는 행성을 찾아 떠나는 우주선처럼, 우리는 개인의 잠재력을 극대화하며 서로를 연결합니다. AI 기술은 항로를 비추는 별빛이 되어, 자율적이고 창의적인 여정을 돕습니다. 우리 플랫폼은 우주 탐험의 정신을 담아, 무한한 가능성을 향해 전진합니다. 모든 사용자가 자신의 우주를 개척하며, 함께하는 협업으로 새로운 가능성을 발견하는 것이 우리의 비전입니다. 진취적인 탐험 정신으로 미래를 열어가는 여정을 함께 하십시오.",
+  "colors": {
+    "main": {
+      "hex": "#0B3D91",
+      "name": "Cosmic Blue"
+    },
+    "sub": [
+      {
+        "hex": "#FF6F61",
+        "name": "Galactic Coral"
+      },
+      {
+        "hex": "#00BFFF",
+        "name": "Stellar Sky"
+      }
+    ]
+  },
+  "assets": {
+    "palette": "./output\\color_palette.png",
+    "logos": [
+      "./output\\logo_01.png",
+      "./output\\logo_02.png"
+    ]
+  }
+}
