@@ -169,3 +169,11 @@ Claude가 직접 작성(README.md는 CLAUDE.md 예외 대상 — Claude 자신�
 추가로 `team-guide/` 폴더(코디세이 기관 제공 PDF)를 루트 `.gitignore`에 추가함 — 기관 저작물이라 공개 저장소에 올라가면 안 된다고 판단, README에는 참조하지 않음.
 
 `requirements.txt`가 PowerShell의 `pip freeze > requirements.txt` 리다이렉트로 UTF-16 인코딩되어 깨져 있던 것을 발견, venv의 pip을 Bash로 직접 호출해 UTF-8로 재생성함.
+
+## 11. GitHub 저장소 생성 및 푸시 (2026-08-22)
+
+사용자가 GitHub에 새 저장소(https://github.com/rhgksruf472/-Project-A-)를 직접 생성. 로컬에 `C2_project-A/` 폴더 자체를 별도 git 저장소로 초기화(cdy 모노레포와 별개, mission-01의 "별도 저장소" 패턴과 동일)하고 `main` 브랜치로 첫 커밋·푸시 완료.
+
+- 포함: `main.py`/`naming.py`/`content.py`/`visual.py`/`brief.json`/`codyssey.md`/`README.md`/`requirements.txt`/`output/`/`team-role-plan.md`(팀원 실명+코드 검토 내용 — 공개 여부 확인 후 포함 결정, 2026-08-22)
+- 제외(`.gitignore`): `venv/`, `.env`, `requirements-checklist.md`, `QnA.md`, `team-guide/`(코디세이 기관 저작물), `team-role-planV2.txt`
+- cdy 루트 저장소에는 아직 커밋하지 않음(사용자 명시 요청 시에만 커밋 — CLAUDE.md 4절). 루트 `README.md` 인덱스에는 새 저장소 링크를 로컬 파일로만 추가해둔 상태.
