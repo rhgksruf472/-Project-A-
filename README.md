@@ -6,6 +6,7 @@
 
 | 항목 | 내용 |
 |---|---|
+| 프로그램 저장소 | https://github.com/rhgksruf472/-Project-A- |
 | 실행 파일 | `main.py` |
 | 실행 명령 | `python main.py` (대화형으로 브리프 경로·출력 폴더 입력) |
 | LLM API | OpenAI GPT-4o (`chat.completions`) |
